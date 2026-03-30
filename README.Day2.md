@@ -162,6 +162,7 @@ justify-content: center;
 
 ---
 
+
 ### 🎯 Eje secundario
 
 ```css
