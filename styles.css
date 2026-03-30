@@ -1,0 +1,76 @@
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e1e, #3a3a3aad);
+    font-family: Arial, sans-serif;
+}
+
+/* TARJETA */
+
+.card {
+    
+    width: 380px;
+    height: 480px;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background: white;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    border: solid black 3px
+    
+}
+
+
+
+/* EFECTO HOVER  */
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* IMAGEN */
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    border: dashed black 1px
+}
+
+/* TEXTO */
+.card h2 {
+    margin: 15px 0 5px;
+    font-family: monospace;
+    font-size: xxx-large;
+}
+
+.role {
+    color: #666;
+    font-size: 28px;
+}
+
+/* BOTÓN */
+.card a { 
+    padding: 10px 15px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+    width:35%;
+    margin: auto;
+}
+
+.card a:hover {
+    background: #0056b3;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
