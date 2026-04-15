@@ -6,14 +6,14 @@
 
 ---
 
-## 🟢 Debugging (Inspector)
+## 🟢 Debugging (Inspector) 
 
 El navegador no es solo donde ves la web.
 Es tu herramienta principal para entender qué está pasando.
 
 ---
 
-### 🔍 ¿Qué es el Inspector?
+### 🔍 ¿Qué es el Inspector? ---> Web de 4 geeks
 
 Permite:
 
@@ -30,10 +30,8 @@ Permite:
 ### 🧠 ¿Qué estamos viendo realmente?
 
 Cuando inspeccionas una web:
-
 * No ves el HTML original
 * Ves el HTML ya procesado por el navegador
-
 El navegador interpreta, corrige y reconstruye.
 
 > El navegador no solo lee el HTML, lo rehace.
@@ -41,28 +39,15 @@ El navegador interpreta, corrige y reconstruye.
 ---
 
 ### 💥 Ejemplo (especificidad)
-
-```html
-<p class="text">Hola</p>
-```
-
-```css
-p {
-  color: red;
-}
-
-.text {
-  color: blue;
-}
-```
-
-👉 Resultado: **azul**
-
 > No gana el primero, gana el más específico.
-
 ---
 
-### 🔧 Error típico
+
+## 🟢 Flexbox
+
+Flexbox sirve para alinear elementos sin sufrir.
+
+---
 
 ```css
 .container {
@@ -134,55 +119,7 @@ Todo en la web es una caja.
 
 ---
 
-## 🟢 Flexbox
 
-Flexbox sirve para alinear elementos sin sufrir.
-
----
-
-### 🧠 Activación
-
-```css
-.container {
-  display: flex;
-}
-```
-
-Si no haces esto → nada funciona.
-
----
-
-### 🎯 Eje principal
-
-```css
-justify-content: center;
-```
-
-👉 Horizontal (por defecto)
-
----
-
-
-### 🎯 Eje secundario
-
-```css
-align-items: center;
-```
-
-👉 Vertical
-
----
-
-### 💥 Ejemplo completo
-
-```css
-.container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-}
-```
 
 👉 Centrado perfecto
 

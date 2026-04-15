@@ -94,7 +94,19 @@ No ejecuta lógica, no toma decisiones, no hace cálculos.
 
 ---
 
-### 📄 Estructura básica -> codigo HTML5
+### 📄 Estructura básica -> codigo HTML5 -> EJEMPLO https://info.cern.ch/
+---
+
+### 🔍 HTML real vs HTML renderizado 
+
+Cuando inspeccionamos una web, hay dos formas de ver el código:
+
+* Inspector (Elements): muestra el HTML ya interpretado por el navegador
+* View Source: muestra el HTML original
+
+El navegador no solo muestra HTML, lo procesa, lo transforma y añade elementos visuales que no estaban en el código original.
+Por eso aparecen cosas como `::marker`, que no forman parte del HTML, sino del renderizado.
+> El navegador no solo lee el HTML, lo reconstruye.
 
 ---
 
@@ -128,18 +140,6 @@ Los atributos añaden información extra a las etiquetas.
 
 > Las etiquetas dicen qué es, los atributos dan detalles.
 
----
-
-### 🔍 HTML real vs HTML renderizado -> EJEMPLO https://info.cern.ch/
-
-Cuando inspeccionamos una web, hay dos formas de ver el código:
-
-* Inspector (Elements): muestra el HTML ya interpretado por el navegador
-* View Source: muestra el HTML original
-
-El navegador no solo muestra HTML, lo procesa, lo transforma y añade elementos visuales que no estaban en el código original.
-Por eso aparecen cosas como `::marker`, que no forman parte del HTML, sino del renderizado.
-> El navegador no solo lee el HTML, lo reconstruye.
 
 ---
 
